@@ -12,6 +12,9 @@ testpaths = ["tests"]
 pythonpath = ["."]
 addopts = "-q"
 
+[tool.setuptools.packages.find]
+include = ["simulations*"]
+
 [tool.ruff]
 line-length = 100
 target-version = "py311"
