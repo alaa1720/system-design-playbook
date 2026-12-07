@@ -1,6 +1,6 @@
 # System Design Playbook
 
-A practical, evidence-driven collection of system design fundamentals, trade-offs, reference architectures, and small runnable simulations.
+A practical collection of system design fundamentals, trade-offs, reference architectures, and runnable simulations.
 
 ## Learning path
 
@@ -12,15 +12,21 @@ A practical, evidence-driven collection of system design fundamentals, trade-off
 6. Security and observability
 7. End-to-end case studies
 
-## Case studies
+## Implemented case studies
 
-- URL shortener
-- Notification platform
-- E-commerce order processing
-- Multi-tenant SaaS
-- Feed and timeline service
+- [URL shortener](docs/case-studies/url-shortener.md)
+- [Notification platform](docs/case-studies/notification-platform.md)
+- [E-commerce order processing](docs/case-studies/order-processing.md)
 
-Each design should include requirements, estimates, API/data model, architecture, bottlenecks, failure modes, security, observability, and alternatives.
+## Runnable simulations
+
+The token-bucket rate limiter in simulations/token_bucket.py has deterministic tests.
+
+```bash
+python -m pip install -e ".[dev]"
+ruff check .
+pytest
+```
 
 ## Engineering principles
 
@@ -28,12 +34,10 @@ Explain why a design is appropriate; do not present one architecture as universa
 
 ## Repository layout
 
-```
-docs/fundamentals/   core concepts
-docs/case-studies/   end-to-end designs
-simulations/         small runnable experiments
-templates/           reusable design checklists
-```
+- docs/fundamentals/ — core concepts
+- docs/case-studies/ — end-to-end designs
+- simulations/ — small runnable experiments
+- templates/ — reusable design checklists
 
 ## License
 
