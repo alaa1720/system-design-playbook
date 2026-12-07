@@ -13,6 +13,7 @@ def test_bucket_allows_burst_then_rejects():
 def test_bucket_refills_over_time():
     bucket = TokenBucket(capacity=2, refill_rate=1, updated_at=10)
     assert bucket.allow(now=10)
+    assert bucket.allow(now=10)
     assert bucket.allow(now=11)
     assert not bucket.allow(now=11)
 
